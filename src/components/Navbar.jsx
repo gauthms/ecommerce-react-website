@@ -15,7 +15,7 @@ export default function Navbar() {
                         Cart
                     </Link>
                     <div className="navbar-auth">
-                        <div class="navbar-auth-links">
+                        <div className="navbar-auth-links">
                             <Link to="/auth" className="btn btn-secondary">
                                 Login
                             </Link>
