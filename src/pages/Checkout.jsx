@@ -7,8 +7,12 @@ export default function Checkout() {
     const total = getCartTotal();
 
     function placeOrder() {
-        alert("Successful Order!");
-        clearCart();
+        if (cartItems.length) {
+            alert("Successful Order!");
+            clearCart();
+        } else {
+            alert("No items added in Cart!");
+        }
     }
 
     return (
